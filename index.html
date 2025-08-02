@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>Facebook - تسجيل الدخول (تجريبي)</title>
+<style>
+    body { font-family: Tahoma, sans-serif; background: #f0f2f5; text-align: center; }
+    .box { background: white; padding: 20px; border-radius: 10px; width: 320px; margin: 60px auto; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
+    input { width: 90%; padding: 10px; margin: 8px 0; border: 1px solid #ccc; border-radius: 5px; }
+    button { background: #1877f2; color: white; padding: 10px; border: none; border-radius: 5px; width: 95%; cursor: pointer; }
+    button:hover { background: #165ec9; }
+    .msg { margin-top: 15px; font-weight: bold; color: red; }
+</style>
+</head>
+<body>
+
+<div class="box">
+    <h2 style="color:#1877f2;">Facebook</h2>
+    <input type="text" id="email" placeholder="البريد الإلكتروني أو رقم الهاتف">
+    <input type="password" id="password" placeholder="كلمة المرور">
+    <button onclick="warnUser()">تسجيل الدخول</button>
+    <div class="msg" id="msg"></div>
+</div>
+
+<script>
+function warnUser() {
+    document.getElementById("msg").innerHTML = 
+        "⚠️ تحذير: هذا رابط تدريبي للتوعية فقط! لا تدخل بياناتك في روابط غير موثوقة.";
+}
+</script>
+
+</body>
+</html>
